@@ -29,3 +29,5 @@ make smoke       # light, dependency-checked demos
 ```
 
 Heavy runs (QEMU, pngcheck, movfuscator) are guarded; scripts skip gracefully when missing.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
